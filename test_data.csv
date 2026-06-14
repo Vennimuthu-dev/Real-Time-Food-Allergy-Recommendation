@@ -1,0 +1,11 @@
+name,image_url,description,cuisine,course,diet,prep_time,ingredients,instructions,allergen_score,matched_allergens,safe_alternatives
+Paneer Tikka,image1.jpg,Indian appetizer,Indian,appetizer,vegetarian,30 minutes,paneer;bell pepper;onion,marinate and grill,35,dairy;bell pepper,tofu tikka
+Butter Chicken,image2.jpg,Creamy chicken curry,Indian,main course,non-vegetarian,45 minutes,chicken;butter;cream;tomato,simmer until tender,45,dairy;gluten,rice curry
+Samosa,image3.jpg,Fried pastry with filling,Indian,appetizer,vegetarian,60 minutes,maida;potato;peas,deep fry until golden,25,gluten;sesame,spring rolls
+Dal Makhani,image4.jpg,Black lentil curry,Indian,main course,vegetarian,120 minutes,lentils;butter;cream;tomato,slow cook,20,dairy,vegetable curry
+Tandoori Chicken,image5.jpg,Grilled chicken,Indian,main course,non-vegetarian,40 minutes,chicken;yogurt;spices,tandoor cook,30,dairy;sesame,fish tandoori
+Chaat,image6.jpg,Indian street food,Indian,snack,vegetarian,20 minutes,potato;chickpeas;tamarind,mix and serve,15,celery;sesame,bhelpuri
+Biryani,image7.jpg,Rice and meat,Indian,main course,non-vegetarian,90 minutes,basmati;meat;onion;spices,layer and cook,50,sesame;gluten,vegetable biryani
+Naan,image8.jpg,Indian bread,Indian,side,vegetarian,30 minutes,maida;yogurt;butter,tandoor bake,20,gluten;dairy,roti
+Mbutter Paneer,image9.jpg,Paneer in butter gravy,Indian,main course,vegetarian,35 minutes,paneer;butter;cream;tomato,simmer,40,dairy;gluten,tofu curry
+Lassi,image10.jpg,Yogurt drink,Indian,beverage,vegetarian,5 minutes,yogurt;water;sugar,blend,10,dairy,fruit juice
